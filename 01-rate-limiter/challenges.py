@@ -17,6 +17,9 @@ Challenge 2 - The fixed window, and its flaw.
 
 from __future__ import annotations
 
+import utils.http_session
+import utils.transport
+import utils.session
 import unittest
 
 import rate_limiter
